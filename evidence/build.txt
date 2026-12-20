@@ -1,0 +1,169 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 257B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.14-slim
+#2 DONE 1.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 108B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 2.62kB done
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/python:3.14-slim@sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76
+#5 resolve docker.io/library/python:3.14-slim@sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76 0.0s done
+#5 sha256:0ae2d03beb7340f68a2bd1df5aa2fe05ab966f74e46d33d462c4dffc1824dd48 0B / 250B 0.2s
+#5 sha256:0ae2d03beb7340f68a2bd1df5aa2fe05ab966f74e46d33d462c4dffc1824dd48 250B / 250B 0.2s done
+#5 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 0B / 12.54MB 0.3s
+#5 sha256:c7c16d3ef33b3cb0c930934eafb896736e93e772348aa1bb8e2a92f35bcddc3a 0B / 1.23MB 0.2s
+#5 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 0B / 30.28MB 0.2s
+#5 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 2.10MB / 12.54MB 0.5s
+#5 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 3.15MB / 12.54MB 0.6s
+#5 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 6.29MB / 12.54MB 0.8s
+#5 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 9.44MB / 12.54MB 0.9s
+#5 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 11.53MB / 12.54MB 1.1s
+#5 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 12.54MB / 12.54MB 1.1s done
+#5 sha256:c7c16d3ef33b3cb0c930934eafb896736e93e772348aa1bb8e2a92f35bcddc3a 1.23MB / 1.23MB 1.2s done
+#5 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 5.24MB / 30.28MB 1.4s
+#5 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 9.44MB / 30.28MB 1.5s
+#5 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 14.68MB / 30.28MB 1.7s
+#5 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 17.83MB / 30.28MB 1.8s
+#5 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 20.97MB / 30.28MB 2.0s
+#5 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 26.21MB / 30.28MB 2.1s
+#5 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 29.36MB / 30.28MB 2.3s
+#5 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 30.28MB / 30.28MB 2.3s done
+#5 extracting sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed
+#5 extracting sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 0.4s done
+#5 DONE 2.7s
+
+#5 [1/5] FROM docker.io/library/python:3.14-slim@sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76
+#5 extracting sha256:c7c16d3ef33b3cb0c930934eafb896736e93e772348aa1bb8e2a92f35bcddc3a 0.0s done
+#5 extracting sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca
+#5 extracting sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 0.2s done
+#5 DONE 2.9s
+
+#5 [1/5] FROM docker.io/library/python:3.14-slim@sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76
+#5 extracting sha256:0ae2d03beb7340f68a2bd1df5aa2fe05ab966f74e46d33d462c4dffc1824dd48 done
+#5 DONE 2.9s
+
+#6 [2/5] WORKDIR /app
+#6 DONE 0.2s
+
+#7 [3/5] COPY requirements.txt .
+#7 DONE 0.0s
+
+#8 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#8 0.824 Collecting annotated-types==0.8.0 (from -r requirements.txt (line 1))
+#8 0.901   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#8 1.044 Collecting anyio==4.15.1 (from -r requirements.txt (line 2))
+#8 1.075   Downloading anyio-4.15.1-py3-none-any.whl.metadata (4.7 kB)
+#8 1.114 Collecting attrs==26.1.0 (from -r requirements.txt (line 3))
+#8 1.144   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#8 1.236 Collecting cffi==2.1.1 (from -r requirements.txt (line 4))
+#8 1.262   Downloading cffi-2.1.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (2.5 kB)
+#8 1.295 Collecting click==8.5.0 (from -r requirements.txt (line 5))
+#8 1.322   Downloading click-8.5.0-py3-none-any.whl.metadata (2.6 kB)
+#8 1.428 Collecting cryptography==50.0.2 (from -r requirements.txt (line 6))
+#8 1.458   Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_aarch64.whl.metadata (4.4 kB)
+#8 1.488 Collecting h11==0.16.0 (from -r requirements.txt (line 7))
+#8 1.515   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#8 1.545 Collecting httpcore2==2.13.1 (from -r requirements.txt (line 8))
+#8 1.575   Downloading httpcore2-2.13.1-py3-none-any.whl.metadata (26 kB)
+#8 1.613 Collecting httpx2==2.13.1 (from -r requirements.txt (line 9))
+#8 1.646   Downloading httpx2-2.13.1-py3-none-any.whl.metadata (9.8 kB)
+#8 1.686 Collecting idna==3.20 (from -r requirements.txt (line 10))
+#8 1.718   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#8 1.765 Collecting jsonschema==4.26.0 (from -r requirements.txt (line 11))
+#8 1.796   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+#8 1.836 Collecting jsonschema-specifications==2025.9.1 (from -r requirements.txt (line 12))
+#8 1.866   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+#8 1.909 Collecting mcp==2.3.0 (from -r requirements.txt (line 13))
+#8 1.941   Downloading mcp-2.3.0-py3-none-any.whl.metadata (6.6 kB)
+#8 2.079 Collecting mcp-types==2.3.0 (from -r requirements.txt (line 14))
+#8 2.111   Downloading mcp_types-2.3.0-py3-none-any.whl.metadata (1.9 kB)
+#8 2.247 Collecting opentelemetry-api==1.45.0 (from -r requirements.txt (line 15))
+#8 2.279   Downloading opentelemetry_api-1.45.0-py3-none-any.whl.metadata (1.4 kB)
+#8 2.316 Collecting pycparser==3.0 (from -r requirements.txt (line 16))
+#8 2.346   Downloading pycparser-3.0-py3-none-any.whl.metadata (8.2 kB)
+#8 2.436 Collecting pydantic==2.13.5 (from -r requirements.txt (line 17))
+#8 2.464   Downloading pydantic-2.13.5-py3-none-any.whl.metadata (110 kB)
+#8 2.849 Collecting pydantic_core==2.46.5 (from -r requirements.txt (line 18))
+#8 2.878   Downloading pydantic_core-2.46.5-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (6.6 kB)
+#8 2.909 Collecting PyJWT==2.15.1 (from -r requirements.txt (line 19))
+#8 2.937   Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+#8 2.967 Collecting python-multipart==0.0.32 (from -r requirements.txt (line 20))
+#8 2.996   Downloading python_multipart-0.0.32-py3-none-any.whl.metadata (2.1 kB)
+#8 3.035 Collecting referencing==0.37.0 (from -r requirements.txt (line 21))
+#8 3.063   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+#8 3.200 Collecting rpds-py==2026.9.1 (from -r requirements.txt (line 22))
+#8 3.231   Downloading rpds_py-2026.9.1-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (4.1 kB)
+#8 3.264 Collecting sse-starlette==3.5.0 (from -r requirements.txt (line 23))
+#8 3.291   Downloading sse_starlette-3.5.0-py3-none-any.whl.metadata (15 kB)
+#8 3.328 Collecting starlette==1.7.0 (from -r requirements.txt (line 24))
+#8 3.358   Downloading starlette-1.7.0-py3-none-any.whl.metadata (6.6 kB)
+#8 3.596 Collecting truststore==0.10.4 (from -r requirements.txt (line 25))
+#8 3.626   Downloading truststore-0.10.4-py3-none-any.whl.metadata (4.4 kB)
+#8 3.664 Collecting typing-inspection==0.4.4 (from -r requirements.txt (line 26))
+#8 3.694   Downloading typing_inspection-0.4.4-py3-none-any.whl.metadata (2.6 kB)
+#8 3.736 Collecting typing_extensions==4.16.0 (from -r requirements.txt (line 27))
+#8 3.767   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#8 3.915 Collecting uvicorn==0.54.0 (from -r requirements.txt (line 28))
+#8 3.945   Downloading uvicorn-0.54.0-py3-none-any.whl.metadata (6.6 kB)
+#8 4.004 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#8 4.032 Downloading anyio-4.15.1-py3-none-any.whl (132 kB)
+#8 4.066 Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+#8 4.203 Downloading cffi-2.1.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (222 kB)
+#8 4.238 Downloading click-8.5.0-py3-none-any.whl (125 kB)
+#8 4.270 Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_aarch64.whl (4.7 MB)
+#8 4.429    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 32.6 MB/s  0:00:00
+#8 4.456 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#8 4.489 Downloading httpcore2-2.13.1-py3-none-any.whl (83 kB)
+#8 4.521 Downloading httpx2-2.13.1-py3-none-any.whl (95 kB)
+#8 4.553 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#8 4.588 Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+#8 4.719 Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+#8 4.753 Downloading mcp-2.3.0-py3-none-any.whl (368 kB)
+#8 4.887 Downloading mcp_types-2.3.0-py3-none-any.whl (69 kB)
+#8 4.918 Downloading opentelemetry_api-1.45.0-py3-none-any.whl (60 kB)
+#8 4.951 Downloading pycparser-3.0-py3-none-any.whl (48 kB)
+#8 4.982 Downloading pydantic-2.13.5-py3-none-any.whl (472 kB)
+#8 5.024 Downloading pydantic_core-2.46.5-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (2.0 MB)
+#8 5.100    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 68.1 MB/s  0:00:00
+#8 5.129 Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+#8 5.259 Downloading python_multipart-0.0.32-py3-none-any.whl (30 kB)
+#8 5.292 Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+#8 5.324 Downloading rpds_py-2026.9.1-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (373 kB)
+#8 5.462 Downloading sse_starlette-3.5.0-py3-none-any.whl (17 kB)
+#8 5.496 Downloading starlette-1.7.0-py3-none-any.whl (78 kB)
+#8 5.629 Downloading truststore-0.10.4-py3-none-any.whl (18 kB)
+#8 5.659 Downloading typing_inspection-0.4.4-py3-none-any.whl (14 kB)
+#8 5.689 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#8 5.821 Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+#8 5.934 Installing collected packages: typing_extensions, truststore, rpds-py, python-multipart, PyJWT, pycparser, idna, h11, click, attrs, annotated-types, uvicorn, typing-inspection, referencing, pydantic_core, opentelemetry-api, httpcore2, cffi, anyio, starlette, pydantic, jsonschema-specifications, httpx2, cryptography, sse-starlette, mcp-types, jsonschema, mcp
+#8 6.652 
+#8 6.653 Successfully installed PyJWT-2.15.1 annotated-types-0.8.0 anyio-4.15.1 attrs-26.1.0 cffi-2.1.1 click-8.5.0 cryptography-50.0.2 h11-0.16.0 httpcore2-2.13.1 httpx2-2.13.1 idna-3.20 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 mcp-2.3.0 mcp-types-2.3.0 opentelemetry-api-1.45.0 pycparser-3.0 pydantic-2.13.5 pydantic_core-2.46.5 python-multipart-0.0.32 referencing-0.37.0 rpds-py-2026.9.1 sse-starlette-3.5.0 starlette-1.7.0 truststore-0.10.4 typing-inspection-0.4.4 typing_extensions-4.16.0 uvicorn-0.54.0
+#8 6.653 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 6.653 
+#8 6.653 [notice] A new release of pip is available: 26.3 -> 26.3.1
+#8 6.653 [notice] To update, run: pip install --upgrade pip
+#8 DONE 6.7s
+
+#9 [5/5] COPY server.py tools.py schedule.json ./
+#9 DONE 0.0s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 0.8s done
+#10 exporting manifest sha256:371ded1075a6d610cf5ba13ab2ae73dc67689ac6019fd86f384797400661ed22 done
+#10 exporting config sha256:f0e13a096cba594ad2f96529d117fb6585a463ce39e65cf941dc96f1fce22ccb done
+#10 exporting attestation manifest sha256:9b6bd4a0b6b10e05c69b0bae44e82dcfbccb455f5b79ef0ed75ebbe313e53a0b done
+#10 exporting manifest list sha256:334b445cf60b030e0b75484da9ef8a84f812963315b62a8ec993bedd910948a6 done
+#10 naming to docker.io/library/clubs:latest done
+#10 unpacking to docker.io/library/clubs:latest
+#10 unpacking to docker.io/library/clubs:latest 0.8s done
+#10 DONE 1.6s
